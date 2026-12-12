@@ -9,9 +9,9 @@
   "lib_slot": 5501123,
   "genesis_unix_ms": null,
   "epoch": 18,
-  "current_slot": 5533809,
+  "current_slot": 5534110,
   "n_peers": 167,
   "n_connections": 176,
-  "updated_utc": "2026-12-12T15:40:09Z",
+  "updated_utc": "2026-12-12T15:45:10Z",
   "reachable": true
 }
